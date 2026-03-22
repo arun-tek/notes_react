@@ -1,0 +1,11 @@
+/* App-specific utility styles - Vite template styles removed */
+
+/* Full-width button utility used in forms */
+.w-full {
+  width: 100%;
+}
+
+/* Flex grow utility */
+.flex-1 {
+  flex: 1;
+}
